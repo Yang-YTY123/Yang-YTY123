@@ -19,7 +19,7 @@
 ## 最近在折腾
 
 <a href="https://github.com/Yang-YTY123/asr-transcriber">
-  <img src="https://raw.githubusercontent.com/Yang-YTY123/Yang-YTY123/main/assets/asr-transcriber.png" alt="ASR Transcriber 主界面截图" width="760">
+  <img src="https://yang-yty123.github.io/asr-transcriber/site-assets/main-window.webp" alt="ASR Transcriber 主界面截图" width="760">
 </a>
 
 **ASR Transcriber**：把音视频拖进来，剩下的交给它。 [仓库 →](https://github.com/Yang-YTY123/asr-transcriber)
